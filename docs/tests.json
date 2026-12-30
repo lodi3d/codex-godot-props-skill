@@ -1,0 +1,51 @@
+{
+  "fitted": {
+    "center_error_m": 0.0,
+    "center_hit": true,
+    "dimensions_m": [
+      0.400000005960464,
+      0.374000012874603,
+      0.215840026736259
+    ],
+    "floor_error_m": 0.0,
+    "ok": true,
+    "outside_clear": true,
+    "size_error_m": 0.0,
+    "textures": {
+      "ok": true,
+      "pbr_surfaces": 1,
+      "surfaces": 1
+    },
+    "top_error_m": 2.98023223876953e-08,
+    "triangles": 7584
+  },
+  "control": {
+    "center_error_m": 0.0400000065565109,
+    "center_hit": true,
+    "dimensions_m": [
+      0.400000005960464,
+      0.374000012874603,
+      0.215840026736259
+    ],
+    "floor_error_m": 0.0400000065565109,
+    "ok": false,
+    "outside_clear": true,
+    "size_error_m": 0.0,
+    "textures": {
+      "ok": true,
+      "pbr_surfaces": 1,
+      "surfaces": 1
+    },
+    "top_error_m": 0.0399999916553497,
+    "triangles": 7584
+  },
+  "missing_map_control": {
+    "ok": false,
+    "pbr_surfaces": 0,
+    "surfaces": 1
+  },
+  "fresh_process_reopen": true,
+  "res_scene_checked": true,
+  "overwrite_blocked": true,
+  "invalid_input_rejected": true
+}
