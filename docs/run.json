@@ -1,0 +1,17 @@
+{
+  "generation_prompt": "Single small stylized vintage camping radio prop, compact mint green rectangular box body with rounded corners, large circular bronze speaker grille, two orange knobs on right, integrated brown top carry handle, black short feet, retro adventure game. Centered isolated, no cable, no text, no antenna, no ground.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:17:03.583Z",
+      "finish_time": "2026-12-30T19:18:37.587Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 8000
+    }
+  ]
+}
