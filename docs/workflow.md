@@ -23,7 +23,7 @@ The box intentionally fills the handle and covers the space beneath the case. It
 
 ## Replace the bundled model
 
-For cloud generation, connect a compatible client to Tripo Studio MCP and check the estimate first. The [measured run](run.json) contains the original prompt. After confirmation, ask Codex to use `tripo_generate_model`, check completion and export a textured GLB. Save the file under a **new** name such as `res://assets/custom.glb`. Use a decoded, self-contained GLB compatible with the Godot importer. A compressed variant may need conversion. Reimport before running.
+For cloud generation, connect a compatible client to Tripo Studio MCP and check the estimate first. The [measured run](run.json) contains the original prompt. After confirmation, ask Codex to use `tripo_text_to_model`, check completion and export a textured GLB. Save the file under a **new** name such as `res://assets/custom.glb`. Use a decoded, self-contained GLB compatible with the Godot importer. A compressed variant may need conversion. Reimport before running.
 
 ```sh
 godot --headless --editor --import
