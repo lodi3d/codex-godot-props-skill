@@ -26,7 +26,7 @@ Use the [official setup instructions](https://github.com/Tripo-Developer/Tripo-S
 ## Run
 
 1. Follow the [Codex prompt and workflow](docs/workflow.md). Run `godot --headless --editor --import` in a fresh copy, then `godot --headless -- --test`. Review FITTED and CONTROL. Verify `--reopen` from another process.
-2. When the user authorizes a new cloud asset, use `tripo_generate_model` with texture and PBR requested. Download the exported GLB to a new path under `res://assets/`. Decode unsupported compression if needed. Do not keep signed links in the project.
+2. When the user authorizes a new cloud asset, use `tripo_text_to_model` with texture and PBR requested. Download the exported GLB to a new path under `res://assets/`. Decode unsupported compression if needed. Do not keep signed links in the project.
 3. Test with `--input=res://assets/custom.glb`. Adapt the specified dimensions, orientation and ray coordinates in a copy only. Compare the screenshot and true contact points.
 4. Use `--save` only in a new location or with permission. Check the reusable scene with `godot --headless --script scripts/review.gd`. No external upload or deployment is needed.
 
